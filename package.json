@@ -1,6 +1,6 @@
 {
   "name": "@modernpoacher/nunjucks",
-  "version": "3.3.74",
+  "version": "3.3.75",
   "description": "Nunjucks for Hapi",
   "keywords": [
     "hapi",
